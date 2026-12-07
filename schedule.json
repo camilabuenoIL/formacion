@@ -108,9 +108,9 @@
               "time": "9:00 – 10:30",
               "owner": "Jorge Pando",
               "slot": "Mañana",
-              "modality": "Presencial",
-              "title": "Bienvenida Oficial e Integración al Equipo Comercial",
-              "desc": "Integración de los nuevos agentes al equipo · entrega del kit de bienvenida · explicación de la dinámica semanal de trabajo · presentación breve de cada agente sobre su experiencia, perfil comercial y objetivos dentro de Inmobiliario Latam.",
+              "modality": "Presencial/Virtual",
+              "title": "Reunión Semanal de Equipo y Revisión de Avances",
+              "desc": "Espacio de seguimiento para revisar avances de la semana, cumplimiento de objetivos y compromisos individuales · identificación de pendientes, oportunidades de mejora y próximos pasos dentro del proceso de formación y gestión comercial.",
               "meetUrl": "https://meet.google.com/qvd-mgxc-zxd",
               "calEventId": "ci0la9jticdequ0aiuhmgn4mv4",
               "isReunion": true
@@ -270,6 +270,17 @@
               "time": "9:00 – 10:30",
               "owner": "Jorge Pando",
               "slot": "Mañana",
+              "modality": "Presencial/Virtual",
+              "title": "Reunión Semanal de Equipo y Revisión de Avances",
+              "desc": "Espacio de seguimiento para revisar avances de la semana, cumplimiento de objetivos y compromisos individuales · identificación de pendientes, oportunidades de mejora y próximos pasos dentro del proceso de formación y gestión comercial.",
+              "meetUrl": "https://meet.google.com/nih-epyr-xhj",
+              "calEventId": "11vrue9eli1qrmpcd1p2jimfh4",
+              "isReunion": true
+            },
+            {
+              "time": "10:30 – 11:30",
+              "owner": "Jorge Pando",
+              "slot": "Mañana",
               "modality": "Presencial",
               "title": "Proceso de Compra Inmobiliaria y Conceptos Comerciales Clave",
               "desc": "Ruta general del cliente en una operación inmobiliaria · reserva, separación, minuta, escritura, crédito hipotecario, cuota inicial y partida registral · glosario básico para sostener conversaciones comerciales con mayor seguridad y criterio.",
@@ -277,7 +288,7 @@
               "calEventId": "3upg51v46c3jem2fp6b2av6o6k"
             },
             {
-              "time": "10:30 – 11:30",
+              "time": "11:30 – 12:30",
               "owner": "Jorge Pando",
               "slot": "Mañana",
               "modality": "Presencial",
@@ -287,7 +298,7 @@
               "calEventId": "dknlpvnmm6ul4mpbjpue3qtm7o"
             },
             {
-              "time": "11:30 – 1:00",
+              "time": "12:30 – 1:30",
               "owner": "Jorge Pando",
               "slot": "Mañana",
               "modality": "Presencial",
