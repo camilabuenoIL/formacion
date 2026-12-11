@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "7 de diciembre de 2026",
+  "lastUpdated": "11 de diciembre de 2026",
   "startDate": "Martes 8 de diciembre de 2026",
   "weeks": [
     {
@@ -134,36 +134,6 @@
               "desc": "Análisis del comportamiento del comprador inmobiliario · motivaciones, miedos y factores de decisión · identificación de perfiles: inversionista, primera vivienda, familia, crédito, contado e indeciso · adaptación del discurso comercial según cada cliente.",
               "meetUrl": "https://meet.google.com/jqh-sczn-xps",
               "calEventId": "t1krc7devcd8c6u18mllpo7ois"
-            },
-            {
-              "time": "3:00 – 4:30",
-              "owner": "Jorge Pando",
-              "slot": "Tarde",
-              "modality": "Presencial",
-              "title": "Calificación Comercial y Matriz de Priorización del Lead",
-              "desc": "Criterios para identificar la calidad de un lead inmobiliario · evaluación de presupuesto, zona de interés, forma de pago, urgencia, capacidad de decisión y disponibilidad · uso de una plantilla de calificación para priorizar oportunidades reales desde el primer contacto.",
-              "meetUrl": "https://meet.google.com/ovi-ptfr-vqx",
-              "calEventId": "qb1k2466f91e5jd42mno3nkitg"
-            },
-            {
-              "time": "4:30 – 5:30",
-              "owner": "Jorge Pando",
-              "slot": "Tarde",
-              "modality": "Presencial",
-              "title": "Derecho Inmobiliario: Documentación, Contratos y Alcance del Agente",
-              "desc": "Marco legal básico del proceso inmobiliario · contratos, escrituras, due diligence y documentos clave · límites del rol del agente, manejo responsable de información y momentos en los que debe escalarse a un especialista.",
-              "meetUrl": "https://meet.google.com/iza-paia-bns",
-              "calEventId": "4u23b2h3dehg0jl9mv5t35nl8k"
-            },
-            {
-              "time": "5:30 – 7:00",
-              "owner": "Jorge Pando",
-              "slot": "Tarde",
-              "modality": "Virtual",
-              "title": "Negociación Consultiva y Manejo de Objeciones Inmobiliarias",
-              "desc": "Introducción a la negociación consultiva y ética · manejo de anclas, concesiones y contraofertas · respuestas profesionales ante objeciones frecuentes del cliente inmobiliario · cómo sostener una conversación comercial sin presionar ni perder autoridad.",
-              "meetUrl": "https://meet.google.com/mon-woso-cvi",
-              "calEventId": "25btrln55v6ehlpnp5aarnre3s"
             }
           ]
         }
@@ -172,7 +142,7 @@
     {
       "label": "Semana 2",
       "title": "Herramientas, negociación y habilitación",
-      "subtitle": "14 – 18 de diciembre",
+      "subtitle": "14 – 21 de diciembre",
       "days": [
         {
           "num": 5,
@@ -263,7 +233,7 @@
         {
           "num": 7,
           "date": "viernes 18 de diciembre de 2026",
-          "badge": "eval",
+          "badge": "reunion",
           "_isoDate": "2026-12-18",
           "sessions": [
             {
@@ -307,6 +277,44 @@
               "meetUrl": "https://meet.google.com/xbd-mgqo-fzp",
               "calEventId": "29vvnhnht017lvj3mm7es6mvts"
             },
+            {
+              "time": "3:00 – 4:30",
+              "owner": "Jorge Pando",
+              "slot": "Tarde",
+              "modality": "Presencial",
+              "title": "Calificación Comercial y Matriz de Priorización del Lead",
+              "desc": "Criterios para identificar la calidad de un lead inmobiliario · evaluación de presupuesto, zona de interés, forma de pago, urgencia, capacidad de decisión y disponibilidad · uso de una plantilla de calificación para priorizar oportunidades reales desde el primer contacto.",
+              "meetUrl": "https://meet.google.com/ovi-ptfr-vqx",
+              "calEventId": "qb1k2466f91e5jd42mno3nkitg"
+            },
+            {
+              "time": "4:30 – 5:30",
+              "owner": "Jorge Pando",
+              "slot": "Tarde",
+              "modality": "Presencial",
+              "title": "Derecho Inmobiliario: Documentación, Contratos y Alcance del Agente",
+              "desc": "Marco legal básico del proceso inmobiliario · contratos, escrituras, due diligence y documentos clave · límites del rol del agente, manejo responsable de información y momentos en los que debe escalarse a un especialista.",
+              "meetUrl": "https://meet.google.com/iza-paia-bns",
+              "calEventId": "4u23b2h3dehg0jl9mv5t35nl8k"
+            },
+            {
+              "time": "5:30 – 7:00",
+              "owner": "Jorge Pando",
+              "slot": "Tarde",
+              "modality": "Virtual",
+              "title": "Negociación Consultiva y Manejo de Objeciones Inmobiliarias",
+              "desc": "Introducción a la negociación consultiva y ética · manejo de anclas, concesiones y contraofertas · respuestas profesionales ante objeciones frecuentes del cliente inmobiliario · cómo sostener una conversación comercial sin presionar ni perder autoridad.",
+              "meetUrl": "https://meet.google.com/mon-woso-cvi",
+              "calEventId": "25btrln55v6ehlpnp5aarnre3s"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "date": "lunes 21 de diciembre de 2026",
+          "badge": "eval",
+          "_isoDate": "2026-12-21",
+          "sessions": [
             {
               "time": "3:00 – 4:00",
               "owner": "Jorge Pando",
